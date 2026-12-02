@@ -1,0 +1,200 @@
+{
+  "parent_rmse": 681.1598326043113,
+  "unreproducible": [
+    "platform rnd.model() is a platform RPC; local replay uses a PyTRIO sampling call against the same sampler path, so decision text may differ",
+    "platform primary metric old/new is evaluated on the HIDDEN set; local replay uses the public validation split only",
+    "platform surrogate/shadow evidence state is not shipped back; recomputed locally"
+  ],
+  "dynamic_replay": [
+    {
+      "round": 1,
+      "action": "conservative",
+      "recommended_lr": 0.003,
+      "final_lr": 0.003,
+      "batch_size": 128,
+      "epochs": 1,
+      "search_method": "checkpoint_reference",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "completed_history": null,
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "parent_rmse": 681.1598,
+      "candidate_rmse": 671.5488,
+      "accepted": true
+    },
+    {
+      "round": 2,
+      "action": "rac",
+      "recommended_lr": 0.0034457268102580808,
+      "final_lr": 0.0034457268102580808,
+      "batch_size": 131,
+      "epochs": 1,
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "completed_history": null,
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "parent_rmse": 671.5488,
+      "candidate_rmse": 659.8911,
+      "accepted": true
+    },
+    {
+      "round": 3,
+      "action": "rac",
+      "recommended_lr": 0.008196764732227316,
+      "final_lr": 0.008196764732227316,
+      "batch_size": 22,
+      "epochs": 4,
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "completed_history": null,
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "parent_rmse": 659.8911,
+      "candidate_rmse": 673.0838,
+      "accepted": false
+    },
+    {
+      "round": 4,
+      "action": "conservative",
+      "recommended_lr": 0.009868572907226985,
+      "final_lr": 0.004934286453613493,
+      "batch_size": 106,
+      "epochs": 1,
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "completed_history": null,
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "parent_rmse": 659.8911,
+      "candidate_rmse": 656.6947,
+      "accepted": true
+    },
+    {
+      "round": 5,
+      "action": "conservative",
+      "recommended_lr": 0.005439536036153442,
+      "final_lr": 0.003,
+      "batch_size": 321,
+      "epochs": 1,
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "completed_history": null,
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "parent_rmse": 656.6947,
+      "candidate_rmse": 663.3661,
+      "accepted": false
+    },
+    {
+      "round": 6,
+      "action": "conservative",
+      "recommended_lr": 0.005557715962508739,
+      "final_lr": 0.003,
+      "batch_size": 46,
+      "epochs": 1,
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "completed_history": null,
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "parent_rmse": 656.6947,
+      "candidate_rmse": 664.0404,
+      "accepted": false
+    },
+    {
+      "round": 7,
+      "action": "conservative",
+      "recommended_lr": 0.005311128461504311,
+      "final_lr": 0.003,
+      "batch_size": 466,
+      "epochs": 1,
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "completed_history": null,
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "parent_rmse": 656.6947,
+      "candidate_rmse": 660.2271,
+      "accepted": false
+    },
+    {
+      "round": 8,
+      "action": "conservative",
+      "recommended_lr": 0.005021401922256843,
+      "final_lr": 0.003,
+      "batch_size": 52,
+      "epochs": 1,
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "completed_history": null,
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "parent_rmse": 656.6947,
+      "candidate_rmse": 656.5339,
+      "accepted": true
+    },
+    {
+      "round": 9,
+      "action": "conservative",
+      "recommended_lr": 0.004941821584212994,
+      "final_lr": 0.003,
+      "batch_size": 207,
+      "epochs": 1,
+      "search_method": "tpe_fallback",
+      "search_reason": "surrogate_quality_failed",
+      "surrogate_mode": "shadow",
+      "completed_history": null,
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "parent_rmse": 656.5339,
+      "candidate_rmse": 663.1952,
+      "accepted": false
+    },
+    {
+      "round": 10,
+      "action": "conservative",
+      "recommended_lr": 0.004924144928927915,
+      "final_lr": 0.003,
+      "batch_size": 16,
+      "epochs": 1,
+      "search_method": "tpe_fallback",
+      "search_reason": "surrogate_quality_failed",
+      "surrogate_mode": "shadow",
+      "completed_history": null,
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "parent_rmse": 656.5339,
+      "candidate_rmse": 665.194,
+      "accepted": false
+    }
+  ]
+}

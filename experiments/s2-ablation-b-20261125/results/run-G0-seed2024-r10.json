@@ -1,0 +1,760 @@
+{
+  "tag": "G0_seed2024",
+  "ema_on": false,
+  "lr_low": 1e-05,
+  "seed": 2024,
+  "final_rmse": 649.2460435727079,
+  "baseline_rmse": 681.1598326043113,
+  "accepted_rounds": 4,
+  "floor_triggered_rounds": 0,
+  "rac_decisions": 4,
+  "conservative_decisions": 6,
+  "search_method_counts": {
+    "checkpoint_reference": 1,
+    "tpe_fallback": 9
+  },
+  "surrogate_actual_proposal_count": 0,
+  "pytrio_calls": 10,
+  "pytrio_failures": 0,
+  "pytrio_retries": 0,
+  "pytrio_total_latency_seconds": 5.573236581993115,
+  "total_cpu_seconds": 0.7130740000000007,
+  "total_search_cpu_seconds": 0.1313019999999998,
+  "total_train_cpu_seconds": 0.24383900000000036,
+  "total_validation_cpu_seconds": 0.02017200000000141,
+  "total_wall_seconds": 6.3704087090081885,
+  "audit": [
+    {
+      "round": 1,
+      "recommended_lr": 0.003,
+      "final_lr": 0.0015,
+      "floor": 1e-05,
+      "floor_triggered": false,
+      "action": "conservative",
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "decision_risk": "medium",
+      "params": {
+        "learning_rate": 0.0015,
+        "batch_size": 128,
+        "epochs": 1,
+        "sampling_level": 1
+      },
+      "search_method": "checkpoint_reference",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "surrogate_activation_reason": null,
+      "surrogate_actual_proposal": false,
+      "candidate_count": null,
+      "eligible_candidate_count": null,
+      "predicted_overall_mae": null,
+      "predicted_cost_seconds": null,
+      "acquisition": null,
+      "forward_validation": null,
+      "history_rounds": [],
+      "parent_rmse": 681.1598326043113,
+      "candidate_rmse": 667.0837208069205,
+      "accepted": true,
+      "bearing_gate": null,
+      "objective_improved": true,
+      "epochs": 1,
+      "samples": 7032,
+      "parent_sha": "5b4b2859a92ccc41",
+      "candidate_sha": "dcf8804b78e310d6",
+      "selected_sha": "dcf8804b78e310d6",
+      "bearing_rmse_diag": {
+        "Bearing1_4": 260.42581912328194,
+        "Bearing2_4": 381.0393270502464,
+        "Bearing3_4": 695.4751931929326
+      },
+      "search_cpu_seconds": 8.299999999916707e-05,
+      "train_cpu_seconds": 0.012442000000000064,
+      "validation_cpu_seconds": 0.0018719999999996517,
+      "decision_latency_seconds": 0.5294561670016265,
+      "wall_seconds": 0.9276422080001794,
+      "process_cpu_seconds": 0.23575999999999997
+    },
+    {
+      "round": 2,
+      "recommended_lr": 2.5495556214495935e-05,
+      "final_lr": 2.5495556214495935e-05,
+      "floor": 1e-05,
+      "floor_triggered": false,
+      "action": "rac",
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "decision_risk": "low",
+      "params": {
+        "learning_rate": 2.5495556214495935e-05,
+        "batch_size": 346,
+        "epochs": 5,
+        "sampling_level": 1
+      },
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "surrogate_activation_reason": null,
+      "surrogate_actual_proposal": false,
+      "candidate_count": null,
+      "eligible_candidate_count": null,
+      "predicted_overall_mae": null,
+      "predicted_cost_seconds": null,
+      "acquisition": null,
+      "forward_validation": null,
+      "history_rounds": [
+        1
+      ],
+      "parent_rmse": 667.0837208069205,
+      "candidate_rmse": 661.0065919671835,
+      "accepted": true,
+      "bearing_gate": null,
+      "objective_improved": true,
+      "epochs": 5,
+      "samples": 7032,
+      "parent_sha": "dcf8804b78e310d6",
+      "candidate_sha": "8f544da29012612d",
+      "selected_sha": "8f544da29012612d",
+      "bearing_rmse_diag": {
+        "Bearing1_4": 265.55517400042714,
+        "Bearing2_4": 369.990058110577,
+        "Bearing3_4": 689.0238537834343
+      },
+      "search_cpu_seconds": 0.0011580000000002144,
+      "train_cpu_seconds": 0.027060000000000528,
+      "validation_cpu_seconds": 0.002082999999999835,
+      "decision_latency_seconds": 0.507573290997243,
+      "wall_seconds": 0.5399703750008484,
+      "process_cpu_seconds": 0.042441999999999425
+    },
+    {
+      "round": 3,
+      "recommended_lr": 4.5502672503933765e-05,
+      "final_lr": 4.5502672503933765e-05,
+      "floor": 1e-05,
+      "floor_triggered": false,
+      "action": "rac",
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "decision_risk": "low",
+      "params": {
+        "learning_rate": 4.5502672503933765e-05,
+        "batch_size": 66,
+        "epochs": 5,
+        "sampling_level": 1
+      },
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "surrogate_activation_reason": null,
+      "surrogate_actual_proposal": false,
+      "candidate_count": null,
+      "eligible_candidate_count": null,
+      "predicted_overall_mae": null,
+      "predicted_cost_seconds": null,
+      "acquisition": null,
+      "forward_validation": null,
+      "history_rounds": [
+        1,
+        2
+      ],
+      "parent_rmse": 661.0065919671835,
+      "candidate_rmse": 658.4755874445611,
+      "accepted": true,
+      "bearing_gate": null,
+      "objective_improved": true,
+      "epochs": 5,
+      "samples": 7032,
+      "parent_sha": "8f544da29012612d",
+      "candidate_sha": "4d8d2f340b8e9989",
+      "selected_sha": "4d8d2f340b8e9989",
+      "bearing_rmse_diag": {
+        "Bearing1_4": 268.13180649213666,
+        "Bearing2_4": 363.15264851155735,
+        "Bearing3_4": 686.3533877522151
+      },
+      "search_cpu_seconds": 0.0009410000000000807,
+      "train_cpu_seconds": 0.055178000000000615,
+      "validation_cpu_seconds": 0.0014639999999994657,
+      "decision_latency_seconds": 0.5496482500020647,
+      "wall_seconds": 0.6088157920021331,
+      "process_cpu_seconds": 0.06805799999999973
+    },
+    {
+      "round": 4,
+      "recommended_lr": 0.0025392284493965284,
+      "final_lr": 0.0025392284493965284,
+      "floor": 1e-05,
+      "floor_triggered": false,
+      "action": "rac",
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "decision_risk": "low",
+      "params": {
+        "learning_rate": 0.0025392284493965284,
+        "batch_size": 366,
+        "epochs": 4,
+        "sampling_level": 2
+      },
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "surrogate_activation_reason": null,
+      "surrogate_actual_proposal": false,
+      "candidate_count": null,
+      "eligible_candidate_count": null,
+      "predicted_overall_mae": null,
+      "predicted_cost_seconds": null,
+      "acquisition": null,
+      "forward_validation": null,
+      "history_rounds": [
+        1,
+        2,
+        3
+      ],
+      "parent_rmse": 658.4755874445611,
+      "candidate_rmse": 649.2460435727079,
+      "accepted": true,
+      "bearing_gate": null,
+      "objective_improved": true,
+      "epochs": 4,
+      "samples": 7032,
+      "parent_sha": "4d8d2f340b8e9989",
+      "candidate_sha": "3cf256b5555e9a41",
+      "selected_sha": "3cf256b5555e9a41",
+      "bearing_rmse_diag": {
+        "Bearing1_4": 286.8674787745588,
+        "Bearing2_4": 355.16337067148595,
+        "Bearing3_4": 676.0373429613894
+      },
+      "search_cpu_seconds": 0.0007140000000003255,
+      "train_cpu_seconds": 0.02596699999999963,
+      "validation_cpu_seconds": 0.0017180000000003304,
+      "decision_latency_seconds": 0.5586241669952869,
+      "wall_seconds": 0.5887207499981741,
+      "process_cpu_seconds": 0.03739500000000007
+    },
+    {
+      "round": 5,
+      "recommended_lr": 0.00899032344039708,
+      "final_lr": 0.00899032344039708,
+      "floor": 1e-05,
+      "floor_triggered": false,
+      "action": "rac",
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "decision_risk": "low",
+      "params": {
+        "learning_rate": 0.00899032344039708,
+        "batch_size": 460,
+        "epochs": 3,
+        "sampling_level": 2
+      },
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "surrogate_activation_reason": null,
+      "surrogate_actual_proposal": false,
+      "candidate_count": null,
+      "eligible_candidate_count": null,
+      "predicted_overall_mae": null,
+      "predicted_cost_seconds": null,
+      "acquisition": null,
+      "forward_validation": null,
+      "history_rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "parent_rmse": 649.2460435727079,
+      "candidate_rmse": 686.8280703567681,
+      "accepted": false,
+      "bearing_gate": null,
+      "objective_improved": false,
+      "epochs": 3,
+      "samples": 7032,
+      "parent_sha": "3cf256b5555e9a41",
+      "candidate_sha": "57050e418baba938",
+      "selected_sha": "3cf256b5555e9a41",
+      "bearing_rmse_diag": {
+        "Bearing1_4": 286.8674787745588,
+        "Bearing2_4": 355.16337067148595,
+        "Bearing3_4": 676.0373429613894
+      },
+      "search_cpu_seconds": 0.003654000000000046,
+      "train_cpu_seconds": 0.020230999999999888,
+      "validation_cpu_seconds": 0.002123000000000985,
+      "decision_latency_seconds": 0.5766122080021887,
+      "wall_seconds": 0.6047476669991738,
+      "process_cpu_seconds": 0.03832500000000039
+    },
+    {
+      "round": 6,
+      "recommended_lr": 0.0005512432248033051,
+      "final_lr": 0.00027562161240165254,
+      "floor": 1e-05,
+      "floor_triggered": false,
+      "action": "conservative",
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "decision_risk": "medium",
+      "params": {
+        "learning_rate": 0.00027562161240165254,
+        "batch_size": 19,
+        "epochs": 1,
+        "sampling_level": 1
+      },
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "surrogate_activation_reason": null,
+      "surrogate_actual_proposal": false,
+      "candidate_count": null,
+      "eligible_candidate_count": null,
+      "predicted_overall_mae": null,
+      "predicted_cost_seconds": null,
+      "acquisition": null,
+      "forward_validation": null,
+      "history_rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "parent_rmse": 649.2460435727079,
+      "candidate_rmse": 672.9704902740895,
+      "accepted": false,
+      "bearing_gate": null,
+      "objective_improved": true,
+      "epochs": 1,
+      "samples": 7032,
+      "parent_sha": "3cf256b5555e9a41",
+      "candidate_sha": "353587df221afe60",
+      "selected_sha": "3cf256b5555e9a41",
+      "bearing_rmse_diag": {
+        "Bearing1_4": 286.8674787745588,
+        "Bearing2_4": 355.16337067148595,
+        "Bearing3_4": 676.0373429613894
+      },
+      "search_cpu_seconds": 0.0042320000000000135,
+      "train_cpu_seconds": 0.038293999999999606,
+      "validation_cpu_seconds": 0.00199899999999964,
+      "decision_latency_seconds": 0.5646655000018654,
+      "wall_seconds": 0.6115795419973438,
+      "process_cpu_seconds": 0.056867000000000445
+    },
+    {
+      "round": 7,
+      "recommended_lr": 0.007029307656148988,
+      "final_lr": 0.003514653828074494,
+      "floor": 1e-05,
+      "floor_triggered": false,
+      "action": "conservative",
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "decision_risk": "medium",
+      "params": {
+        "learning_rate": 0.003514653828074494,
+        "batch_size": 170,
+        "epochs": 1,
+        "sampling_level": 1
+      },
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "surrogate_activation_reason": null,
+      "surrogate_actual_proposal": false,
+      "candidate_count": null,
+      "eligible_candidate_count": null,
+      "predicted_overall_mae": null,
+      "predicted_cost_seconds": null,
+      "acquisition": null,
+      "forward_validation": null,
+      "history_rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "parent_rmse": 649.2460435727079,
+      "candidate_rmse": 673.2319445675686,
+      "accepted": false,
+      "bearing_gate": null,
+      "objective_improved": false,
+      "epochs": 1,
+      "samples": 7032,
+      "parent_sha": "3cf256b5555e9a41",
+      "candidate_sha": "d2e7279902ff9835",
+      "selected_sha": "3cf256b5555e9a41",
+      "bearing_rmse_diag": {
+        "Bearing1_4": 286.8674787745588,
+        "Bearing2_4": 355.16337067148595,
+        "Bearing3_4": 676.0373429613894
+      },
+      "search_cpu_seconds": 0.0027970000000001605,
+      "train_cpu_seconds": 0.010568999999999384,
+      "validation_cpu_seconds": 0.002135000000000886,
+      "decision_latency_seconds": 0.5660247079940746,
+      "wall_seconds": 0.5837605830020038,
+      "process_cpu_seconds": 0.023715000000000153
+    },
+    {
+      "round": 8,
+      "recommended_lr": 0.0005349969103655849,
+      "final_lr": 0.00026749845518279247,
+      "floor": 1e-05,
+      "floor_triggered": false,
+      "action": "conservative",
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "decision_risk": "medium",
+      "params": {
+        "learning_rate": 0.00026749845518279247,
+        "batch_size": 46,
+        "epochs": 1,
+        "sampling_level": 1
+      },
+      "search_method": "tpe_fallback",
+      "search_reason": "insufficient_history",
+      "surrogate_mode": "shadow",
+      "surrogate_activation_reason": null,
+      "surrogate_actual_proposal": false,
+      "candidate_count": null,
+      "eligible_candidate_count": null,
+      "predicted_overall_mae": null,
+      "predicted_cost_seconds": null,
+      "acquisition": null,
+      "forward_validation": null,
+      "history_rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "parent_rmse": 649.2460435727079,
+      "candidate_rmse": 666.331685020334,
+      "accepted": false,
+      "bearing_gate": null,
+      "objective_improved": true,
+      "epochs": 1,
+      "samples": 7032,
+      "parent_sha": "3cf256b5555e9a41",
+      "candidate_sha": "ec757b2ea0e2d4bb",
+      "selected_sha": "3cf256b5555e9a41",
+      "bearing_rmse_diag": {
+        "Bearing1_4": 286.8674787745588,
+        "Bearing2_4": 355.16337067148595,
+        "Bearing3_4": 676.0373429613894
+      },
+      "search_cpu_seconds": 0.005485000000000184,
+      "train_cpu_seconds": 0.01996500000000001,
+      "validation_cpu_seconds": 0.0022890000000010957,
+      "decision_latency_seconds": 0.5641162079991773,
+      "wall_seconds": 0.5944713749995572,
+      "process_cpu_seconds": 0.04042700000000021
+    },
+    {
+      "round": 9,
+      "recommended_lr": 0.0011158082862763642,
+      "final_lr": 0.0005579041431381821,
+      "floor": 1e-05,
+      "floor_triggered": false,
+      "action": "conservative",
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "decision_risk": "medium",
+      "params": {
+        "learning_rate": 0.0005579041431381821,
+        "batch_size": 239,
+        "epochs": 1,
+        "sampling_level": 1
+      },
+      "search_method": "tpe_fallback",
+      "search_reason": "surrogate_shadow_only",
+      "surrogate_mode": "shadow",
+      "surrogate_activation_reason": null,
+      "surrogate_actual_proposal": false,
+      "candidate_count": 128,
+      "eligible_candidate_count": 128,
+      "predicted_overall_mae": null,
+      "predicted_cost_seconds": 0.5914027257141498,
+      "acquisition": 0.0007196203492960731,
+      "forward_validation": {
+        "passed": true,
+        "reason": "passed",
+        "normalized_mae": 0.0072793036440264025,
+        "naive_normalized_mae": 0.009569866208817205,
+        "mae_vs_naive_ratio": 0.7606484234146983,
+        "rank_correlation": 0.5,
+        "approximate_tree_band_coverage": 1.0,
+        "uncertainty_kind": "uncalibrated tree dispersion; coverage is diagnostic only",
+        "forward_normalized_residuals": [
+          [
+            0.008982182845755471
+          ],
+          [
+            0.005053740214362001
+          ],
+          [
+            -0.007801987871961735
+          ]
+        ],
+        "forward_splits": [
+          {
+            "training_trials": 5,
+            "held_out_trial_position": 5
+          },
+          {
+            "training_trials": 6,
+            "held_out_trial_position": 6
+          },
+          {
+            "training_trials": 7,
+            "held_out_trial_position": 7
+          }
+        ],
+        "performance_validation": {
+          "passed": true,
+          "reason": "passed",
+          "normalized_mae": 0.0072793036440264025,
+          "naive_normalized_mae": 0.009569866208817205,
+          "mae_vs_naive_ratio": 0.7606484234146983,
+          "rank_correlation": 0.5,
+          "forward_splits": [
+            {
+              "training_trials": 5,
+              "held_out_trial_position": 5
+            },
+            {
+              "training_trials": 6,
+              "held_out_trial_position": 6
+            },
+            {
+              "training_trials": 7,
+              "held_out_trial_position": 7
+            }
+          ]
+        },
+        "cost_validation": {
+          "passed": false,
+          "reason": "cost_surrogate_quality_failed",
+          "log_mae": 0.17797656987888363,
+          "median_baseline_log_mae": 0.022815629902583272,
+          "mae_vs_naive_ratio": 7.8006423946565,
+          "rank_correlation": 0.5,
+          "forward_splits": [
+            {
+              "training_trials": 5,
+              "held_out_trial_position": 5
+            },
+            {
+              "training_trials": 6,
+              "held_out_trial_position": 6
+            },
+            {
+              "training_trials": 7,
+              "held_out_trial_position": 7
+            }
+          ],
+          "maximum_log_mae_ratio": 1.0
+        }
+      },
+      "history_rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "parent_rmse": 649.2460435727079,
+      "candidate_rmse": 660.4158562454974,
+      "accepted": false,
+      "bearing_gate": null,
+      "objective_improved": true,
+      "epochs": 1,
+      "samples": 7032,
+      "parent_sha": "3cf256b5555e9a41",
+      "candidate_sha": "ea2fa59de7f23050",
+      "selected_sha": "3cf256b5555e9a41",
+      "bearing_rmse_diag": {
+        "Bearing1_4": 286.8674787745588,
+        "Bearing2_4": 355.16337067148595,
+        "Bearing3_4": 676.0373429613894
+      },
+      "search_cpu_seconds": 0.05401200000000017,
+      "train_cpu_seconds": 0.00867900000000077,
+      "validation_cpu_seconds": 0.0023399999999993426,
+      "decision_latency_seconds": 0.5828476250026142,
+      "wall_seconds": 0.6495723750049365,
+      "process_cpu_seconds": 0.07630099999999995
+    },
+    {
+      "round": 10,
+      "recommended_lr": 0.0010357668024851554,
+      "final_lr": 0.0005178834012425777,
+      "floor": 1e-05,
+      "floor_triggered": false,
+      "action": "conservative",
+      "decision_valid": true,
+      "decision_reason_codes": [
+        "history"
+      ],
+      "decision_risk": "medium",
+      "params": {
+        "learning_rate": 0.0005178834012425777,
+        "batch_size": 31,
+        "epochs": 1,
+        "sampling_level": 1
+      },
+      "search_method": "tpe_fallback",
+      "search_reason": "surrogate_shadow_only",
+      "surrogate_mode": "shadow",
+      "surrogate_activation_reason": null,
+      "surrogate_actual_proposal": false,
+      "candidate_count": 128,
+      "eligible_candidate_count": 128,
+      "predicted_overall_mae": null,
+      "predicted_cost_seconds": 0.5956255830257988,
+      "acquisition": 0.0005415839387806024,
+      "forward_validation": {
+        "passed": true,
+        "reason": "passed",
+        "normalized_mae": 0.009130162272781073,
+        "naive_normalized_mae": 0.008276046639070963,
+        "mae_vs_naive_ratio": 1.1032033374096584,
+        "rank_correlation": 0.5,
+        "approximate_tree_band_coverage": 0.6666666666666666,
+        "uncertainty_kind": "uncalibrated tree dispersion; coverage is diagnostic only",
+        "forward_normalized_residuals": [
+          [
+            0.006170277203480179
+          ],
+          [
+            -0.005960152114342865
+          ],
+          [
+            -0.015260057500520174
+          ]
+        ],
+        "forward_splits": [
+          {
+            "training_trials": 6,
+            "held_out_trial_position": 6
+          },
+          {
+            "training_trials": 7,
+            "held_out_trial_position": 7
+          },
+          {
+            "training_trials": 8,
+            "held_out_trial_position": 8
+          }
+        ],
+        "performance_validation": {
+          "passed": true,
+          "reason": "passed",
+          "normalized_mae": 0.009130162272781073,
+          "naive_normalized_mae": 0.008276046639070963,
+          "mae_vs_naive_ratio": 1.1032033374096584,
+          "rank_correlation": 0.5,
+          "forward_splits": [
+            {
+              "training_trials": 6,
+              "held_out_trial_position": 6
+            },
+            {
+              "training_trials": 7,
+              "held_out_trial_position": 7
+            },
+            {
+              "training_trials": 8,
+              "held_out_trial_position": 8
+            }
+          ]
+        },
+        "cost_validation": {
+          "passed": false,
+          "reason": "cost_surrogate_quality_failed",
+          "log_mae": 0.1255643791945082,
+          "median_baseline_log_mae": 0.04557230371029821,
+          "mae_vs_naive_ratio": 2.755278293428334,
+          "rank_correlation": -1.0,
+          "forward_splits": [
+            {
+              "training_trials": 6,
+              "held_out_trial_position": 6
+            },
+            {
+              "training_trials": 7,
+              "held_out_trial_position": 7
+            },
+            {
+              "training_trials": 8,
+              "held_out_trial_position": 8
+            }
+          ],
+          "maximum_log_mae_ratio": 1.0
+        }
+      },
+      "history_rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "parent_rmse": 649.2460435727079,
+      "candidate_rmse": 673.5959971375669,
+      "accepted": false,
+      "bearing_gate": null,
+      "objective_improved": true,
+      "epochs": 1,
+      "samples": 7032,
+      "parent_sha": "3cf256b5555e9a41",
+      "candidate_sha": "6c80aeb22acf3c21",
+      "selected_sha": "3cf256b5555e9a41",
+      "bearing_rmse_diag": {
+        "Bearing1_4": 286.8674787745588,
+        "Bearing2_4": 355.16337067148595,
+        "Bearing3_4": 676.0373429613894
+      },
+      "search_cpu_seconds": 0.058225999999999445,
+      "train_cpu_seconds": 0.025453999999999866,
+      "validation_cpu_seconds": 0.0021490000000001785,
+      "decision_latency_seconds": 0.5736684579969733,
+      "wall_seconds": 0.6611280420038383,
+      "process_cpu_seconds": 0.09378400000000031
+    }
+  ]
+}
